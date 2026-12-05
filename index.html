@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>деняк — семейный бюджет, который понимает текст</title>
+  <meta name="description" content="Бесплатное локальное приложение для семейного бюджета. Ввод трат обычным текстом, локальная Ollama или свой API, Excel/CSV, счета и категории.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="деняк — на главную">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h10a2 2 0 0 1 2 2v1.5"/>
+          <path d="M4.5 7.5V18a2 2 0 0 0 2 2H19a2 2 0 0 0 2-2v-1.5"/>
+          <path d="M21 12.5h-4.25a2.25 2.25 0 0 0 0 4.5H21z"/>
+          <path d="M17.4 14.75h.01"/>
+        </svg>
+      </span>
+      <span>деняк<span class="dot">.</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#features">Возможности</a>
+      <a href="#ai">ИИ</a>
+      <a href="#download">Скачать</a>
+      <a href="#support">Поддержать</a>
+    </nav>
+    <a class="btn btn-small" href="#download">Скачать</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">локальный учёт семейного бюджета</span>
+        <h1>Деньги любят<br><em>простоту.</em></h1>
+        <p class="lead">Записывайте траты обычным текстом — «озон 1500, обед 300, зарплата 120000». Приложение само разложит всё по категориям, счетам и членам семьи.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">Скачать бесплатно</a>
+          <a class="btn" href="#ai">Как работает ИИ</a>
+        </div>
+        <div class="hero-meta">
+          <span>Windows 10/11</span>
+          <span>Без установки</span>
+          <span>Данные локально</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="browser">
+          <div class="browser-top"><i></i><i></i><i></i><span>деняк — обзор</span></div>
+          <div class="browser-screen"><img src="assets/overview.jpeg" alt="Обзор семейного бюджета"></div>
+        </div>
+        <div class="float-card">
+          <span class="float-icon">₽</span>
+          <div><b>13 операций</b><small>разобрано за 0,0 с</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-head">
+        <span class="eyebrow">без лишнего</span>
+        <h2>Всё, что нужно для семейного бюджета</h2>
+        <p>Никаких банковских подключений и облачных аккаунтов. Только ваши данные и удобный ввод.</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <span class="feature-icon">✍️</span>
+          <h3>Ввод текстом</h3>
+          <p>«вчера продукты 2450 и такси 380» — две операции, даты и категории без ручных форм.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">🖥️</span>
+          <h3>Локальная модель</h3>
+          <p>Ollama на вашем компьютере. Бесплатно, приватно и без отправки текста в интернет.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">🔑</span>
+          <h3>Или свой API</h3>
+          <p>OpenAI-совместимый сервис: DeepSeek, OpenRouter, OpenAI, LM Studio. Ключ хранится локально.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">🏷️</span>
+          <h3>Свои категории</h3>
+          <p>Цвета, линейные иконки, ассоциации магазинов. Ozon, WB и другие сами попадут в «Маркетплейсы».</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">📊</span>
+          <h3>Графики и итоги</h3>
+          <p>Доходы, расходы, баланс, динамика по месяцам и разбивка по категориям и членам семьи.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">📥</span>
+          <h3>Excel и CSV</h3>
+          <p>Импорт с автоматическим определением колонок, предпросмотром и созданием категорий.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ai" class="section split">
+      <div class="split-visual">
+        <div class="browser small">
+          <div class="browser-top"><i></i><i></i><i></i><span>Добавить с помощью ИИ</span></div>
+          <div class="browser-screen"><img src="assets/ai.jpeg" alt="ИИ-разбор текста о тратах"></div>
+        </div>
+      </div>
+      <div class="split-copy">
+        <span class="eyebrow">ИИ без облака</span>
+        <h2>Пишите как другу.<br>Получайте готовый бюджет.</h2>
+        <p>Простые записи разбираются мгновенно, без модели. Сложные фразы, даты и несколько операций уходят в выбранную вами модель.</p>
+        <div class="code-chips">
+          <code>ollama pull qwen2.5:3b-instruct</code>
+          <code>DeepSeek / OpenRouter / LM Studio</code>
+        </div>
+        <ul class="checks">
+          <li>Понимает несколько операций в одном сообщении</li>
+          <li>Учитывает «вчера», «3 декабря», минус и плюс</li>
+          <li>Сохраняет название магазина в комментарии</li>
+          <li>Ключ API шифруется средствами Windows</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">спокойный интерфейс</span>
+        <h2>Ничего лишнего</h2>
+        <p>Светлая и тёмная темы, мягкие карточки, линейные иконки и никакой рекламы.</p>
+      </div>
+      <div class="gallery">
+        <div class="browser"><div class="browser-top"><i></i><i></i><i></i><span>Категории</span></div><div class="browser-screen"><img src="assets/categories.jpeg" alt="Категории расходов и доходов"></div></div>
+      </div>
+    </section>
+
+    <section id="download" class="section download">
+      <div class="download-card">
+        <div>
+          <span class="eyebrow">бесплатно</span>
+          <h2>Скачайте деняк</h2>
+          <p>Windows 10/11 · 64-bit · ~44 МБ. Распакуйте и запустите — установка не нужна.</p>
+        </div>
+        <div class="download-actions">
+          <a class="btn btn-primary btn-large" href="https://github.com/pashkagribok-ai/denyak/releases/latest/download/denyak-win-x64.zip">Скачать для Windows</a>
+          <small>Версия 1.0.0 · без .NET-зависимостей</small>
+        </div>
+      </div>
+      <div class="steps">
+        <div><b>1</b><span>Скачайте и распакуйте архив</span></div>
+        <div><b>2</b><span>Запустите <code>FamilyBudget.exe</code></span></div>
+        <div><b>3</b><span>Откроется браузер — можно вести бюджет</span></div>
+      </div>
+    </section>
+
+    <section id="support" class="section support">
+      <div class="support-card">
+        <div class="support-icon">♥</div>
+        <div>
+          <span class="eyebrow">по желанию</span>
+          <h2>Поддержать проект</h2>
+          <p>Приложение бесплатное и без рекламы. Если оно помогает вам каждый месяц — можно отблагодарить автора донатом. Это не обязательно и не открывает дополнительные функции.</p>
+        </div>
+        <a class="btn" id="donate-link" href="#support">Поддержать проект</a>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="section-head"><span class="eyebrow">вопросы</span><h2>Коротко о главном</h2></div>
+      <div class="faq-grid">
+        <details><summary>Это правда бесплатно?</summary><p>Да. Приложение можно скачать и использовать без оплаты. Донат — добровольная благодарность.</p></details>
+        <details><summary>Куда уходят мои данные?</summary><p>Финансовые данные хранятся в файле на вашем компьютере. Если вы подключили локальную Ollama — текст не покидает ПК. Если выбрали свой API — текст операции уходит выбранному провайдеру.</p></details>
+        <details><summary>Нужна ли видеокарта?</summary><p>Для локальной модели — желательно. Без неё можно подключить любой OpenAI-совместимый API и платить только за запросы.</p></details>
+        <details><summary>Есть ли банковская синхронизация?</summary><p>Нет. Импорт из Excel/CSV и ввод текстом — осознанный выбор в пользу простоты и приватности.</p></details>
+        <details><summary>На какой ОС работает?</summary><p>Windows 10/11, 64-bit. Приложение запускает локальный сервер и открывает браузер.</p></details>
+        <details><summary>Как добавить Ozon и WB в «Маркетплейсы»?</summary><p>Откройте категорию и добавьте ассоциации: Ozon, Озон, Wildberries, Вайлдберриз, ВБ, WB. Дальше они будут распознаваться автоматически.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">
+      <span class="brand-mark small">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h10a2 2 0 0 1 2 2v1.5"/>
+          <path d="M4.5 7.5V18a2 2 0 0 0 2 2H19a2 2 0 0 0 2-2v-1.5"/>
+          <path d="M21 12.5h-4.25a2.25 2.25 0 0 0 0 4.5H21z"/>
+        </svg>
+      </span>
+      <span>деняк<span class="dot">.</span></span>
+    </div>
+    <p>© 2026 · бесплатный локальный семейный бюджет</p>
+    <p class="muted">Иконки — <a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a> (ISC)</p>
+  </footer>
+
+  <script>
+    // Ссылка на страницу донатов.
+    const DONATE_URL = 'https://boosty.to/pashkagribok/donate';
+    const donate = document.getElementById('donate-link');
+    if (DONATE_URL) {
+      donate.href = DONATE_URL;
+      donate.textContent = 'Поддержать проект';
+      donate.target = '_blank';
+      donate.rel = 'noopener';
+    }
+  </script>
+</body>
+</html>
