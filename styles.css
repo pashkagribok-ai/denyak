@@ -229,7 +229,7 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
 .support-card p { margin-top: 7px; color: var(--text-2); font-size: 12.5px; max-width: 640px; }
 .support-card .btn { margin-left: auto; flex: none; }
 
-.faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
 details { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; }
 summary { cursor: pointer; font-weight: 600; font-size: 13px; }
 details p { margin-top: 9px; color: var(--text-2); font-size: 12.5px; }
