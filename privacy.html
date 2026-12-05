@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — деняк</title>
+  <meta name="description" content="Как приложение «деняк» хранит данные и когда текст операций передаётся выбранному AI-провайдеру.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://pashkagribok-ai.github.io/denyak/privacy.html">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="деняк — на главную">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h10a2 2 0 0 1 2 2v1.5"/>
+          <path d="M4.5 7.5V18a2 2 0 0 0 2 2H19a2 2 0 0 0 2-2v-1.5"/>
+          <path d="M21 12.5h-4.25a2.25 2.25 0 0 0 0 4.5H21z"/>
+        </svg>
+      </span>
+      <span>деняк<span class="dot">.</span></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">На главную</a>
+      <a href="index.html#download">Скачать</a>
+    </nav>
+    <a class="btn btn-small" href="index.html#download">Скачать</a>
+  </header>
+
+  <main class="section privacy-page">
+    <span class="eyebrow">документы</span>
+    <h1>Политика конфиденциальности</h1>
+    <p class="privacy-updated">Обновлено: 6 декабря 2026</p>
+
+    <p class="privacy-lead">«деняк» — локальное приложение для семейного бюджета. Финансовые данные хранятся на компьютере пользователя и не отправляются на серверы проекта.</p>
+
+    <h2>Какие данные хранит приложение</h2>
+    <ul>
+      <li>операции, счета, категории, члены семьи и настройки — в файле <code>%LOCALAPPDATA%\DenyakBudget\data.json</code>;</li>
+      <li>резервные копии — в папке <code>backups</code> рядом с файлом данных;</li>
+      <li>API-ключ — в зашифрованном виде средствами Windows (DPAPI).</li>
+    </ul>
+    <p>Доступ к этим данным есть только у пользователя компьютера. Приложение не создаёт облачный аккаунт и не синхронизирует данные с сервером.</p>
+
+    <h2>Использование ИИ</h2>
+    <ul>
+      <li><b>Локальная Ollama.</b> Текст операций обрабатывается на компьютере и не покидает его.</li>
+      <li><b>Свой OpenAI-совместимый API.</b> Текст операции отправляется выбранному пользователем провайдеру. Провайдер обрабатывает его по своей политике конфиденциальности и тарифам.</li>
+      <li><b>Серверы «деняка».</b> Приложение не отправляет финансовые данные на серверы проекта.</li>
+    </ul>
+
+    <h2>Сайт</h2>
+    <ul>
+      <li>сайт статический и размещён на GitHub Pages;</li>
+      <li>сайт не использует cookies и системы аналитики;</li>
+      <li>GitHub может обрабатывать технические данные (IP-адрес, user-agent) по своей политике конфиденциальности;</li>
+      <li>скачивание архива происходит через GitHub Releases.</li>
+    </ul>
+
+    <h2>Донаты</h2>
+    <p>Добровольные донаты обрабатываются на стороне Boosty. Проект не получает и не хранит данные банковских карт.</p>
+
+    <h2>Ссылки на сторонние сервисы</h2>
+    <p>В приложении и на сайте есть ссылки на сторонние сервисы: Boosty, Telegram, Polza.ai, GitHub. При переходе по ним действуют их собственные правила и политики.</p>
+
+    <h2>Изменения</h2>
+    <p>Политика может обновляться. Актуальная версия всегда доступна на этой странице, дата обновления указана сверху.</p>
+
+    <h2>Контакты</h2>
+    <p>Вопросы по данным и приватности — в Telegram: <a href="https://t.me/denyak_app" target="_blank" rel="noopener">@denyak_app</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">
+      <span class="brand-mark small">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h10a2 2 0 0 1 2 2v1.5"/>
+          <path d="M4.5 7.5V18a2 2 0 0 0 2 2H19a2 2 0 0 0 2-2v-1.5"/>
+          <path d="M21 12.5h-4.25a2.25 2.25 0 0 0 0 4.5H21z"/>
+        </svg>
+      </span>
+      <span>деняк<span class="dot">.</span></span>
+    </div>
+    <p>© 2026 · бесплатный локальный семейный бюджет</p>
+    <p class="muted"><a href="index.html">Главная</a> · <a href="https://t.me/denyak_app" target="_blank" rel="noopener">Telegram</a></p>
+  </footer>
+</body>
+</html>
