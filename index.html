@@ -25,6 +25,8 @@
   <meta name="twitter:image" content="https://pashkagribok-ai.github.io/denyak/assets/og.jpg">
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -43,6 +45,7 @@
     <nav class="nav">
       <a href="#features">Возможности</a>
       <a href="#ai">ИИ</a>
+      <a href="#mobile">С телефона</a>
       <a href="#download">Скачать</a>
       <a href="#support">Поддержать</a>
     </nav>
@@ -141,6 +144,26 @@
       </div>
     </section>
 
+    <section id="mobile" class="section split">
+      <div class="split-copy">
+        <span class="eyebrow">телефон и другие компьютеры</span>
+        <h2>Бюджет под рукой —<br>в вашей Wi-Fi сети.</h2>
+        <p>Приложение работает на вашем компьютере, а открывать его можно с телефона или ноутбука в той же сети. В настройках есть QR-код и ссылка: отсканировали — и ведёте бюджет с телефона.</p>
+        <ul class="checks">
+          <li>Без облака: данные остаются на вашем компьютере</li>
+          <li>Доступ по ссылке с кодом, а не для всех в сети</li>
+          <li>iPhone, Android и другие компьютеры</li>
+          <li>Можно добавить на экран «Домой»</li>
+        </ul>
+        <p class="split-note">Нужны одна Wi-Fi сеть, разрешение брандмауэра Windows и включённый компьютер. Гостевой Wi-Fi и режим изоляции клиентов не подойдут.</p>
+      </div>
+      <div class="split-visual">
+        <div class="phone">
+          <img src="assets/mobile.jpeg" alt="деняк на телефоне">
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="section-head">
         <span class="eyebrow">спокойный интерфейс</span>
@@ -191,6 +214,8 @@
         <details><summary>Куда уходят мои данные?</summary><p>Финансовые данные хранятся в файле на вашем компьютере. Если вы подключили локальную Ollama — текст не покидает ПК. Если выбрали свой API — текст операции уходит выбранному провайдеру.</p></details>
         <details><summary>Нужна ли видеокарта?</summary><p>Для локальной модели — желательно. Без неё можно подключить любой OpenAI-совместимый API и платить только за запросы.</p></details>
         <details><summary>Есть ли банковская синхронизация?</summary><p>Нет. Импорт из Excel/CSV и ввод текстом — осознанный выбор в пользу простоты и приватности.</p></details>
+        <details><summary>Можно открывать с телефона?</summary><p>Да. В настройках приложения есть QR-код и ссылка для телефона и других компьютеров в той же Wi-Fi сети. Финансовые данные при этом остаются на вашем компьютере.</p></details>
+        <details><summary>Что нужно для доступа с телефона?</summary><p>Одна Wi-Fi сеть, разрешение брандмауэра Windows для FamilyBudget.exe и включённый компьютер. Ссылка содержит код доступа — не пересылайте её посторонним.</p></details>
         <details><summary>На какой ОС работает?</summary><p>Windows 10/11, 64-bit. Приложение запускает локальный сервер и открывает браузер.</p></details>
         <details><summary>Как добавить Ozon и WB в «Маркетплейсы»?</summary><p>Откройте категорию и добавьте ассоциации: Ozon, Озон, Wildberries, Вайлдберриз, ВБ, WB. Дальше они будут распознаваться автоматически.</p></details>
       </div>

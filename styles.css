@@ -179,6 +179,37 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 58px; align-items: center; }
 .split-copy h2 { font-size: clamp(30px, 4vw, 44px); }
 .split-copy p { margin-top: 14px; color: var(--text-2); font-size: 14px; }
+.split-note { margin-top: 16px; font-size: 12px; color: var(--muted); }
+.phone {
+  width: min(292px, 78%);
+  aspect-ratio: 390 / 800;
+  margin: 0 auto;
+  padding: 9px;
+  border-radius: 42px;
+  background: #1b1d29;
+  box-shadow: 0 40px 80px -34px rgba(24, 27, 40, .55);
+  position: relative;
+}
+.phone::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92px;
+  height: 22px;
+  border-radius: 0 0 14px 14px;
+  background: #1b1d29;
+  z-index: 2;
+}
+.phone img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 34px;
+}
 .code-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px; }
 .code-chips code { padding: 8px 11px; border-radius: 9px; background: var(--surface); border: 1px solid var(--border); font-size: 11px; color: var(--accent); }
 .checks { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 10px; }
