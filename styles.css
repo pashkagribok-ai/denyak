@@ -386,25 +386,28 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
   position: fixed;
   inset: 0;
   z-index: 300;
-  display: grid;
-  place-items: center;
+  height: 100dvh;
   padding: 24px;
   background: rgba(8, 10, 16, .92);
   backdrop-filter: blur(6px);
-  overflow: hidden;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
 }
 .lightbox[hidden] { display: none; }
 .lightbox img {
-  max-width: 100%;
-  max-height: 100%;
+  display: block;
+  margin: 0 auto;
   width: auto;
+  max-width: 100%;
   height: auto;
   border-radius: 12px;
   background: #fff;
   box-shadow: 0 30px 80px rgba(0, 0, 0, .55);
 }
+.lightbox.is-fit { display: grid; place-items: center; overflow: hidden; }
+.lightbox.is-fit img { max-height: calc(100dvh - 48px); }
 .lightbox-close {
-  position: absolute;
+  position: fixed;
   top: calc(18px + env(safe-area-inset-top, 0px));
   right: calc(18px + env(safe-area-inset-right, 0px));
   width: 44px;

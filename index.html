@@ -149,7 +149,7 @@
       <div class="split-visual">
         <div class="browser small">
           <div class="browser-top"><span>Добавить с помощью ИИ</span><span class="win-controls" aria-hidden="true"><i class="min"></i><i class="max"></i><i class="close"></i></span></div>
-          <div class="browser-screen zoomable"><img src="assets/ai.jpeg" alt="ИИ-разбор текста о тратах" loading="lazy" decoding="async" data-lightbox title="Открыть крупнее"></div>
+          <div class="browser-screen zoomable"><img src="assets/ai.jpeg" alt="ИИ-разбор текста о тратах" loading="lazy" decoding="async" data-lightbox data-lightbox-fit title="Открыть крупнее"></div>
         </div>
       </div>
       <div class="split-copy">
@@ -283,7 +283,7 @@
         <p>Светлая и тёмная темы, мягкие карточки, линейные иконки и никакой рекламы.</p>
       </div>
       <div class="gallery">
-        <div class="browser"><div class="browser-top"><span>Категории</span><span class="win-controls" aria-hidden="true"><i class="min"></i><i class="max"></i><i class="close"></i></span></div><div class="browser-screen zoomable"><img src="assets/categories.jpeg" alt="Категории расходов и доходов" loading="lazy" decoding="async" data-lightbox title="Открыть крупнее"></div></div>
+        <div class="browser"><div class="browser-top"><span>Категории</span><span class="win-controls" aria-hidden="true"><i class="min"></i><i class="max"></i><i class="close"></i></span></div><div class="browser-screen zoomable"><img src="assets/categories.jpeg" alt="Категории расходов и доходов" loading="lazy" decoding="async" data-lightbox data-lightbox-fit title="Открыть крупнее"></div></div>
       </div>
     </section>
 
@@ -390,6 +390,8 @@
         img.addEventListener('click', () => {
           lightboxImg.src = img.currentSrc || img.src;
           lightboxImg.alt = img.alt || '';
+          lightbox.classList.toggle('is-fit', img.hasAttribute('data-lightbox-fit'));
+          lightbox.scrollTop = 0;
           lightbox.hidden = false;
           document.body.classList.add('lightbox-open');
         });
