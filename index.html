@@ -96,7 +96,7 @@
       <div class="hero-visual">
         <div class="browser">
           <div class="browser-top"><i></i><i></i><i></i><span>деняк — обзор</span></div>
-          <div class="browser-screen"><img src="assets/overview.jpeg" alt="Обзор семейного бюджета"></div>
+          <div class="browser-screen zoomable"><img src="assets/overview.jpeg" alt="Обзор семейного бюджета" data-lightbox title="Открыть крупнее"></div>
         </div>
         <div class="float-card">
           <span class="float-icon">₽</span>
@@ -113,32 +113,32 @@
       </div>
       <div class="features">
         <article class="feature">
-          <span class="feature-icon">✍️</span>
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L18 10a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></span>
           <h3>Ввод текстом</h3>
           <p>«вчера продукты 2450 и такси 380» — две операции, даты и категории без ручных форм.</p>
         </article>
         <article class="feature">
-          <span class="feature-icon">🖥️</span>
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/></svg></span>
           <h3>Локальная модель</h3>
           <p>Ollama на вашем компьютере. Бесплатно, приватно и без отправки текста в интернет.</p>
         </article>
         <article class="feature">
-          <span class="feature-icon">🔑</span>
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="12" r="4"/><path d="M12 12h8M17 12v4M20 12v3"/></svg></span>
           <h3>Или свой API</h3>
           <p>OpenAI-совместимый сервис: DeepSeek, OpenRouter, OpenAI, LM Studio. Ключ хранится локально. Для новичков есть пошаговая инструкция внутри приложения.</p>
         </article>
         <article class="feature">
-          <span class="feature-icon">🏷️</span>
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12l-8 8-8-8V4h8z"/><circle cx="8" cy="8" r="1.4"/></svg></span>
           <h3>Свои категории</h3>
-          <p>Цвета, линейные иконки, ассоциации магазинов. Ozon, WB и другие сами попадут в «Маркетплейсы».</p>
+          <p>Цвета, линейные иконки, ассоциации магазинов. Привяжите Ozon, WB и другие к своей категории — дальше они распознаются сами.</p>
         </article>
         <article class="feature">
-          <span class="feature-icon">📊</span>
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10M11 20V4M17 20v-7M3 20h18"/></svg></span>
           <h3>Графики и итоги</h3>
           <p>Доходы, расходы, баланс, динамика по месяцам и разбивка по категориям и членам семьи.</p>
         </article>
         <article class="feature">
-          <span class="feature-icon">📥</span>
+          <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M12 12v6M9 15l3 3 3-3"/></svg></span>
           <h3>Excel и CSV</h3>
           <p>Импорт с автоматическим определением колонок, предпросмотром и созданием категорий.</p>
         </article>
@@ -149,7 +149,7 @@
       <div class="split-visual">
         <div class="browser small">
           <div class="browser-top"><i></i><i></i><i></i><span>Добавить с помощью ИИ</span></div>
-          <div class="browser-screen"><img src="assets/ai.jpeg" alt="ИИ-разбор текста о тратах"></div>
+          <div class="browser-screen zoomable"><img src="assets/ai.jpeg" alt="ИИ-разбор текста о тратах" loading="lazy" decoding="async" data-lightbox title="Открыть крупнее"></div>
         </div>
       </div>
       <div class="split-copy">
@@ -172,7 +172,7 @@
     <section id="mobile" class="section split">
       <div class="split-copy">
         <span class="eyebrow">телефон и другие компьютеры</span>
-        <h2>Бюджет под рукой —<br>в вашей Wi-Fi сети.</h2>
+        <h2>Бюджет под&nbsp;рукой&nbsp;— <br>в вашей Wi-Fi сети.</h2>
         <p>Приложение работает на вашем компьютере, а открывать его можно с телефона или ноутбука в той же сети. В настройках есть QR-код и ссылка: отсканировали — и ведёте бюджет с телефона.</p>
         <ul class="checks">
           <li>Без облака: данные остаются на вашем компьютере</li>
@@ -184,8 +184,82 @@
         <p class="split-note">Нужны одна Wi-Fi сеть, разрешение брандмауэра Windows и включённый компьютер. Гостевой Wi-Fi и режим изоляции клиентов не подойдут.</p>
       </div>
       <div class="split-visual">
-        <div class="phone">
-          <img src="assets/mobile.jpeg" alt="деняк на телефоне">
+        <div class="phone" aria-label="Приложение деняк на телефоне">
+          <div class="phone-screen">
+            <div class="status-bar">
+              <span class="status-time">9:41</span>
+              <span class="status-island" aria-hidden="true"></span>
+              <svg class="status-icons" viewBox="0 0 66 16" aria-hidden="true">
+                <rect x="0" y="10" width="3" height="4" rx="1" fill="currentColor"/>
+                <rect x="5" y="7" width="3" height="7" rx="1" fill="currentColor"/>
+                <rect x="10" y="4" width="3" height="10" rx="1" fill="currentColor"/>
+                <rect x="15" y="1.5" width="3" height="12.5" rx="1" fill="currentColor"/>
+                <path d="M25 8a9 9 0 0 1 12 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M27.5 11a5 5 0 0 1 7 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <circle cx="31" cy="13.6" r="1.3" fill="currentColor"/>
+                <rect x="44" y="3" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <rect x="46" y="5" width="12" height="6" rx="1.5" fill="currentColor"/>
+                <path d="M64 6v4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="phone-app">
+              <div class="ph-top">
+                <span class="ph-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </span>
+                <div class="ph-title"><b>Обзор</b><small>Декабрь 2026</small></div>
+                <span class="ph-icon ph-refresh">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.7"/><path d="M20 4v7h-7"/></svg>
+                </span>
+              </div>
+
+              <div class="ph-actions">
+                <span class="ph-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M5 20h14"/></svg>Импорт</span>
+                <span class="ph-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3l1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7z"/><path d="M18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg>С ИИ</span>
+                <span class="ph-btn primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Операция</span>
+              </div>
+
+              <div class="ph-seg"><span class="on">Месяц</span><span>Год</span><span>Всё</span><span>Период</span></div>
+
+              <div class="ph-period"><span>‹</span>декабрь 2026<span>›</span></div>
+
+              <div class="ph-filters">
+                <span class="ph-filter">Все счета <span class="ph-chev">⌄</span></span>
+                <span class="ph-filter">Вся семья <span class="ph-chev">⌄</span></span>
+              </div>
+
+              <div class="ph-stats">
+                <div class="ph-stat ph-income">
+                  <small>Доходы</small>
+                  <b>84 300 ₽</b>
+                  <span>4 поступления</span>
+                  <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg></i>
+                </div>
+                <div class="ph-stat ph-expense">
+                  <small>Расходы</small>
+                  <b>61 240,50 ₽</b>
+                  <span>1 963,50 ₽ в день в среднем</span>
+                  <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1"/><circle cx="19" cy="20" r="1"/><path d="M3 4h2l2.3 11h11.4l2-8H6"/></svg></i>
+                </div>
+                <div class="ph-stat ph-accent">
+                  <small>Баланс периода</small>
+                  <b>+23 059,50 ₽</b>
+                  <span>27 операций</span>
+                  <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18"/><path d="M16 14h2"/></svg></i>
+                </div>
+                <div class="ph-stat ph-dark">
+                  <small>Всего на счетах</small>
+                  <b>312 480,20 ₽</b>
+                  <span>3 счёта</span>
+                  <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8"/><path d="M3 21h18"/><path d="M12 3l9 5H3z"/></svg></i>
+                </div>
+                <div class="ph-stat ph-next">
+                  <small>Расходы по категориям</small>
+                  <span>6 категорий</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -197,7 +271,7 @@
         <p>Светлая и тёмная темы, мягкие карточки, линейные иконки и никакой рекламы.</p>
       </div>
       <div class="gallery">
-        <div class="browser"><div class="browser-top"><i></i><i></i><i></i><span>Категории</span></div><div class="browser-screen"><img src="assets/categories.jpeg" alt="Категории расходов и доходов"></div></div>
+        <div class="browser"><div class="browser-top"><i></i><i></i><i></i><span>Категории</span></div><div class="browser-screen zoomable"><img src="assets/categories.jpeg" alt="Категории расходов и доходов" loading="lazy" decoding="async" data-lightbox title="Открыть крупнее"></div></div>
       </div>
     </section>
 
@@ -206,7 +280,7 @@
         <div>
           <span class="eyebrow">бесплатно</span>
           <h2>Скачайте деняк</h2>
-          <p>Windows 10/11 · 64-bit · ~40 МБ.</p>
+          <p>Windows 10/11 · 64-bit · ~42 МБ.</p>
         </div>
         <div class="download-actions">
           <a class="btn btn-primary btn-large" href="https://github.com/pashkagribok-ai/denyak/releases/latest/download/denyak-win-x64.zip">Скачать для Windows</a>
@@ -221,7 +295,7 @@
       </div>
       <details class="download-check">
         <summary>Проверить файл перед запуском</summary>
-        <p>В архиве только <code>FamilyBudget.exe</code> и папка <code>wwwroot</code>. Установщика, служб и автозапуска нет.</p>
+        <p>В архиве <code>FamilyBudget.exe</code>, папка <code>wwwroot</code>, README и ярлык запуска. Установщика, служб и автозапуска нет.</p>
         <p>Контрольная сумма SHA-256 опубликована на <a href="https://github.com/pashkagribok-ai/denyak/releases/latest" target="_blank" rel="noopener">странице релиза</a>. Сверить можно в PowerShell:</p>
         <pre><code>Get-FileHash .\denyak-win-x64.zip -Algorithm SHA256</code></pre>
         <p>Значение должно совпасть с указанным на GitHub. Если не совпало — файл запускать не нужно.</p>
@@ -250,7 +324,7 @@
         <details><summary>Можно открывать с телефона?</summary><p>Да. В настройках приложения есть QR-код и ссылка для телефона и других компьютеров в той же Wi-Fi сети. Финансовые данные при этом остаются на вашем компьютере.</p></details>
         <details><summary>Что нужно для доступа с телефона?</summary><p>Одна Wi-Fi сеть, разрешение брандмауэра Windows для FamilyBudget.exe и включённый компьютер. Ссылка содержит код доступа — не пересылайте её посторонним.</p></details>
         <details><summary>На какой ОС работает?</summary><p>Windows 10/11, 64-bit. Приложение запускает локальный сервер и открывает браузер.</p></details>
-        <details><summary>Как добавить Ozon и WB в «Маркетплейсы»?</summary><p>Откройте категорию и добавьте ассоциации: Ozon, Озон, Wildberries, Вайлдберриз, ВБ, WB. Дальше они будут распознаваться автоматически.</p></details>
+        <details><summary>Как добавить Ozon и WB в «Маркетплейсы»?</summary><p>Создайте категорию «Маркетплейсы» или откройте подходящую и добавьте ассоциации: Ozon, Озон, Wildberries, Вайлдберриз, ВБ, WB. Дальше они будут распознаваться автоматически.</p></details>
       </div>
     </section>
   </main>
@@ -270,6 +344,11 @@
     <p class="muted"><a href="https://t.me/denyak_app" target="_blank" rel="noopener">Telegram</a> · <a href="https://boosty.to/pashkagribok/donate" target="_blank" rel="noopener">Boosty</a> · <a href="privacy.html">Конфиденциальность</a> · Иконки — <a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a> (ISC)</p>
   </footer>
 
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+    <button type="button" class="lightbox-close" aria-label="Закрыть">×</button>
+    <img id="lightbox-img" alt="">
+  </div>
+
   <script>
     // Ссылка на страницу донатов.
     const DONATE_URL = 'https://boosty.to/pashkagribok/donate';
@@ -279,6 +358,31 @@
       donate.textContent = 'Поддержать проект';
       donate.target = '_blank';
       donate.rel = 'noopener';
+    }
+
+    // Просмотр скриншотов крупным планом.
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    if (lightbox && lightboxImg) {
+      const closeLightbox = () => {
+        lightbox.hidden = true;
+        lightboxImg.removeAttribute('src');
+        document.body.classList.remove('lightbox-open');
+      };
+      document.querySelectorAll('img[data-lightbox]').forEach((img) => {
+        img.addEventListener('click', () => {
+          lightboxImg.src = img.currentSrc || img.src;
+          lightboxImg.alt = img.alt || '';
+          lightbox.hidden = false;
+          document.body.classList.add('lightbox-open');
+        });
+      });
+      lightbox.addEventListener('click', (event) => {
+        if (event.target === lightbox || event.target.closest('.lightbox-close')) closeLightbox();
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !lightbox.hidden) closeLightbox();
+      });
     }
   </script>
 </body>
