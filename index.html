@@ -383,7 +383,10 @@
     if (lightbox && lightboxImg) {
       const closeLightbox = () => {
         lightbox.hidden = true;
+        lightbox.classList.remove('is-fit');
         lightboxImg.removeAttribute('src');
+        lightboxImg.alt = '';
+        lightbox.scrollTop = 0;
         document.body.classList.remove('lightbox-open');
       };
       document.querySelectorAll('img[data-lightbox]').forEach((img) => {

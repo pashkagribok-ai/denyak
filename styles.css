@@ -393,7 +393,7 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
   overflow: auto;
   -webkit-overflow-scrolling: touch;
 }
-.lightbox[hidden] { display: none; }
+.lightbox[hidden] { display: none !important; }
 .lightbox img {
   display: block;
   margin: 0 auto;
