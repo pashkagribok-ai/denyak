@@ -28,6 +28,31 @@
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "деняк",
+    "url": "https://pashkagribok-ai.github.io/denyak/",
+    "downloadUrl": "https://github.com/pashkagribok-ai/denyak/releases/latest/download/denyak-win-x64.zip",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "softwareVersion": "0.1.3",
+    "inLanguage": "ru",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+    "description": "Бесплатное приложение для семейного бюджета на Windows: ввод трат обычным текстом, локальная Ollama или свой API, данные хранятся на компьютере.",
+    "screenshot": "https://pashkagribok-ai.github.io/denyak/assets/overview.jpeg",
+    "featureList": [
+      "Ввод операций обычным текстом",
+      "Локальная Ollama или OpenAI-совместимый API",
+      "Доступ с телефона по Wi-Fi",
+      "Импорт Excel и CSV",
+      "Данные хранятся локально"
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -194,6 +219,13 @@
         <div><b>2</b><span>Запустите <code>FamilyBudget.exe</code></span></div>
         <div><b>3</b><span>Откроется браузер — можно вести бюджет</span></div>
       </div>
+      <details class="download-check">
+        <summary>Проверить файл перед запуском</summary>
+        <p>В архиве только <code>FamilyBudget.exe</code> и папка <code>wwwroot</code>. Установщика, служб и автозапуска нет.</p>
+        <p>Контрольная сумма SHA-256 опубликована на <a href="https://github.com/pashkagribok-ai/denyak/releases/latest" target="_blank" rel="noopener">странице релиза</a>. Сверить можно в PowerShell:</p>
+        <pre><code>Get-FileHash .\denyak-win-x64.zip -Algorithm SHA256</code></pre>
+        <p>Значение должно совпасть с указанным на GitHub. Если не совпало — файл запускать не нужно.</p>
+      </details>
     </section>
 
     <section id="support" class="section support">
