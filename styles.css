@@ -102,12 +102,12 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
   margin-bottom: 14px;
 }
 
-.hero h1 { font-size: clamp(46px, 6vw, 72px); font-weight: 720; }
+.hero h1 { font-size: clamp(46px, 6vw, 72px); font-weight: 720; line-height: 1; }
 .hero h1 em { font-style: normal; color: var(--accent); }
 .lead { margin-top: 22px; max-width: 500px; font-size: 17px; color: var(--text-2); }
 .hero-actions { display: flex; gap: 10px; margin-top: 28px; flex-wrap: wrap; }
 .hero-meta { display: flex; gap: 18px; margin-top: 18px; font-size: 11.5px; color: var(--muted); flex-wrap: wrap; }
-.hero-meta span::before { content: "В·"; margin-right: 7px; color: var(--accent); }
+.hero-meta span::before { content: "\00B7"; margin-right: 7px; color: var(--accent); }
 .hero-meta span:first-child::before { content: none; margin: 0; }
 
 .hero-visual { position: relative; }
@@ -124,16 +124,20 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
   border-bottom: 1px solid var(--border);
   display: flex;
   align-items: center;
-  gap: 6px;
+  justify-content: space-between;
+  gap: 10px;
   padding: 0 13px;
   font-size: 10.5px;
   color: var(--muted);
 }
-.browser-top i { width: 8px; height: 8px; border-radius: 50%; background: #d7dae3; }
-.browser-top i:nth-child(1) { background: #fca5a5; }
-.browser-top i:nth-child(2) { background: #fcd34d; }
-.browser-top i:nth-child(3) { background: #86efac; }
-.browser-top span { margin-left: 8px; }
+.browser-top > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.win-controls { display: flex; align-items: center; gap: 12px; flex: none; }
+.win-controls i { position: relative; display: block; width: 10px; height: 10px; opacity: .6; }
+.win-controls i::before, .win-controls i::after { content: ""; position: absolute; background: currentColor; }
+.win-controls .min::before { left: 1px; right: 1px; top: 5px; height: 1px; }
+.win-controls .max::before { inset: 1px; border: 1px solid currentColor; background: none; }
+.win-controls .close::before, .win-controls .close::after { left: 1px; right: 1px; top: 5px; height: 1px; transform: rotate(45deg); }
+.win-controls .close::after { transform: rotate(-45deg); }
 .browser-screen { overflow: hidden; }
 .browser-screen img { display: block; width: 100%; height: auto; }
 .hero-visual .browser-screen { height: 500px; }
@@ -347,7 +351,7 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
 .code-chips code { padding: 8px 11px; border-radius: 9px; background: var(--surface); border: 1px solid var(--border); font-size: 11px; color: var(--accent); }
 .checks { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 10px; }
 .checks li { position: relative; padding-left: 26px; font-size: 13px; color: var(--text-2); }
-.checks li::before { content: "вњ“"; position: absolute; left: 0; top: 0; width: 17px; height: 17px; border-radius: 50%; background: #e8f8ef; color: var(--green); font-size: 11px; display: grid; place-items: center; }
+.checks li::before { content: "\2713"; position: absolute; left: 0; top: 0; width: 17px; height: 17px; border-radius: 50%; background: #e8f8ef; color: var(--green); font-size: 11px; display: grid; place-items: center; }
 
 .gallery .browser { max-width: 990px; margin: 0 auto; box-shadow: var(--shadow); }
 .gallery .browser-screen { max-height: 560px; }
@@ -357,7 +361,7 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
 
 .zoomable { position: relative; }
 .zoomable::after {
-  content: "РЈРІРµР»РёС‡РёС‚СЊ";
+  content: "\0423\0432\0435\043B\0438\0447\0438\0442\044C";
   position: absolute;
   top: 10px;
   right: 10px;
@@ -420,11 +424,11 @@ body.lightbox-open { overflow: hidden; }
     linear-gradient(135deg, #312e81, var(--accent) 55%, #6d5df0);
   box-shadow: 0 30px 60px -30px rgba(49, 46, 129, .8);
 }
-.download-card .eyebrow { color: #c7d2fe; }
+.download-card .eyebrow { color: #c7d2fe; margin-bottom: 8px; }
 .download-card h2 { font-size: clamp(30px, 4vw, 42px); }
 .download-card .dot { color: #c7d2fe; }
 .download-card p { margin-top: 8px; color: #dbe0ff; font-size: 13px; }
-.download-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: 4px; }
+.download-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: 0; }
 .download-head .btn { flex: none; }
 .download-head .btn-primary { background: #fff; color: var(--accent); border-color: #fff; }
 .download-head .btn-primary:hover { background: #f4f4ff; }
