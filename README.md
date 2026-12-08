@@ -4,9 +4,9 @@
 
 Пишете «вчера продукты 2450, такси 380, зарплата 120000» — приложение само раскладывает это на операции: дата, сумма, категория, счёт и член семьи.
 
-**Скачать:** https://pashkagribok-ai.github.io/denyak/
+**Скачать:** https://denyak.ru/
 
-[Telegram](https://t.me/denyak_app) · [Boosty](https://boosty.to/pashkagribok/donate) · [Политика конфиденциальности](https://pashkagribok-ai.github.io/denyak/privacy.html) · [История версий](CHANGELOG.md)
+[Telegram](https://t.me/denyak_app) · [Boosty](https://boosty.to/pashkagribok/donate) · [Политика конфиденциальности](https://denyak.ru/privacy.html) · [История версий](CHANGELOG.md)
 
 ![деняк — семейный бюджет, который понимает текст](assets/og.jpg)
 
