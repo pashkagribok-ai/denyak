@@ -156,9 +156,15 @@
         <span class="eyebrow">ИИ без облака</span>
         <h2>Пишите как другу.<br>Получайте готовый бюджет.</h2>
         <p>Простые записи разбираются мгновенно, без модели. Сложные фразы, даты и несколько операций уходят в выбранную вами модель.</p>
-        <div class="code-chips">
-          <code>ollama pull qwen2.5:3b-instruct</code>
-          <code>DeepSeek / OpenRouter / LM Studio</code>
+        <div class="ai-options">
+          <div class="ai-option">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/></svg>
+            <span><b>Локальная Ollama</b><small>Бесплатно, без интернета</small></span>
+          </div>
+          <div class="ai-option">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="12" r="4"/><path d="M12 12h8M17 12v4M20 12v3"/></svg>
+            <span><b>Свой API</b><small>DeepSeek, OpenRouter, LM Studio</small></span>
+          </div>
         </div>
         <ul class="checks">
           <li>Понимает несколько операций в одном сообщении</li>
@@ -290,7 +296,6 @@
             <a class="btn btn-primary btn-large" href="https://github.com/pashkagribok-ai/denyak/releases/latest/download/denyak-win-x64.zip">Скачать для Windows</a>
           </div>
           <p>Windows 10/11 · 64-bit · ~42 МБ · версия 0.1.3 · без .NET-зависимостей</p>
-          <p class="download-mobile-note">На телефоне приложение не устанавливается. Откройте его по ссылке с компьютера, где оно запущено — <a href="#mobile">как это работает</a>.</p>
         </div>
       </div>
       <div class="steps">
@@ -357,7 +362,7 @@
   </footer>
 
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
-    <button type="button" class="lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="lightbox-close" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <img id="lightbox-img" alt="">
   </div>
 
