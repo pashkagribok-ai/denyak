@@ -202,27 +202,46 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
 }
 .status-bar {
   flex: none;
-  height: 42px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 18px;
+  height: 44px;
   position: relative;
   color: #181a20;
 }
-.status-time { font-size: 13px; font-weight: 650; letter-spacing: .01em; }
+.status-time {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: calc(50% - 42px);
+  transform: translateY(-50%);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: .01em;
+  line-height: 1;
+}
 .status-island {
   position: absolute;
-  top: 7px;
+  top: 50%;
   left: 50%;
-  transform: translateX(-50%);
+  transform: translate(-50%, -50%);
   width: 84px;
   height: 21px;
   border-radius: 14px;
   background: #0a0b0f;
   z-index: 2;
 }
-.status-icons { width: 53px; height: 13px; color: #181a20; flex: none; }
+.status-icons {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: calc(50% - 42px);
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #181a20;
+}
+.status-icons svg { width: 16px; height: 16px; display: block; flex: none; }
 .phone-app {
   flex: 1;
   min-height: 0;
@@ -318,8 +337,9 @@ code { font-family: "Cascadia Code", Consolas, monospace; }
   #mobile .split-copy h2 { font-size: 26px; }
   #mobile .split-copy h2 br { display: none; }
   .status-island { width: 70px; height: 19px; }
-  .status-time { font-size: 12px; }
-  .status-icons { width: 48px; }
+  .status-time { width: calc(50% - 35px); font-size: 12px; }
+  .status-icons { width: calc(50% - 35px); gap: 4px; }
+  .status-icons svg { width: 15px; height: 15px; }
   .ph-btn { font-size: 9.5px; gap: 3px; }
   .ph-btn svg { width: 10px; height: 10px; }
 }
