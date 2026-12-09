@@ -1,6 +1,6 @@
 (() => {
   // Номер счётчика Яндекс.Метрики. Пока пусто — код не загружает tag.js.
-  const METRIKA_ID = '';
+  const METRIKA_ID = '114981819';
 
   if (!METRIKA_ID) return;
 
