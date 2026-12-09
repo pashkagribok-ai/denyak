@@ -600,10 +600,10 @@ details p { margin-top: 9px; color: var(--text-2); font-size: 12.5px; }
 .article-related a { color: var(--accent); }
 .article-note { margin-top: 18px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-2); font-size: 13.5px; color: var(--text-2); }
 .article-note b { color: var(--text); }
-.article-faq { margin-top: 34px; }
-.article-faq details { border-bottom: 1px solid var(--border); padding: 12px 0; }
-.article-faq summary { font-weight: 600; cursor: pointer; }
-.article-faq p { margin-top: 6px; }
+.article-faq { margin-top: 18px; padding: 18px; background: var(--bg); border-radius: 20px; }
+.article-faq details { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+.article-faq summary { font-weight: 600; cursor: pointer; font-size: 13px; }
+.article-faq p { margin-top: 8px; font-size: 13px; line-height: 1.6; color: var(--text-2); }
 
 /* Article hub */
 .hub-head { text-align: center; padding: 18px 24px 10px; }
@@ -620,6 +620,7 @@ details p { margin-top: 9px; color: var(--text-2); font-size: 12.5px; }
   .article-page { padding: 0 14px 52px; }
   .article { padding: 22px 18px; border-radius: 18px; }
   .article-cta { padding: 20px; }
+  .article-faq { padding: 12px; }
   .hub-grid { grid-template-columns: 1fr; padding: 0 18px 48px; }
   .hub-head { padding: 6px 18px 8px; }
   .hub-lead { padding: 6px 18px 22px; }
