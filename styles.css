@@ -448,6 +448,8 @@ body.lightbox-open { overflow: hidden; }
 .steps div { display: flex; gap: 12px; align-items: center; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; font-size: 12px; color: var(--text-2); }
 .steps b { width: 28px; height: 28px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 12px; flex: none; }
 .steps code { font-size: 11px; color: var(--accent); }
+.download-guide { margin-top: 12px; font-size: 12.5px; color: var(--muted); }
+.download-guide a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
 
 .download-check { margin-top: 12px; padding: 14px 18px; }
 .download-check summary { font-size: 12.5px; }
