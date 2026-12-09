@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Как установить деняк на Windows: пошагово — деняк</title>
+  <meta name="description" content="Скачать, распаковать, обойти SmartScreen, запустить и настроить семейный бюджет. Доступ с телефона по Wi-Fi и резервная копия данных.">
+  <link rel="canonical" href="https://denyak.ru/kak-ustanovit-denyak.html">
+  <meta name="theme-color" content="#4f46e5">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="деняк">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Как установить деняк на Windows: пошагово">
+  <meta property="og:description" content="Скачать, распаковать, запустить и настроить семейный бюджет. SmartScreen, доступ с телефона и резервная копия.">
+  <meta property="og:url" content="https://denyak.ru/kak-ustanovit-denyak.html">
+  <meta property="og:image" content="https://denyak.ru/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Как установить деняк на Windows: пошагово">
+  <meta name="twitter:description" content="Скачать, распаковать, обойти SmartScreen и настроить бюджет.">
+  <meta name="twitter:image" content="https://denyak.ru/assets/og.jpg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Как установить деняк на Windows: пошагово",
+        "description": "Скачать, распаковать, обойти SmartScreen, запустить и настроить семейный бюджет.",
+        "image": "https://denyak.ru/assets/og.jpg",
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "inLanguage": "ru",
+        "author": { "@type": "Organization", "name": "деняк" },
+        "publisher": { "@type": "Organization", "name": "деняк", "logo": { "@type": "ImageObject", "url": "https://denyak.ru/favicon.svg" } },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://denyak.ru/kak-ustanovit-denyak.html" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Нужно ли устанавливать .NET?", "acceptedAnswer": { "@type": "Answer", "text": "Нет. В архив входит самодостаточная сборка: .NET-зависимости не требуются." } },
+          { "@type": "Question", "name": "Это установщик или портативная программа?", "acceptedAnswer": { "@type": "Answer", "text": "Это архив с EXE и папкой wwwroot. Установщика, служб и автозапуска нет: распакуйте архив и запустите FamilyBudget.exe." } },
+          { "@type": "Question", "name": "Где хранятся данные?", "acceptedAnswer": { "@type": "Answer", "text": "В файле %LOCALAPPDATA%\\DenyakBudget\\data.json. Его можно копировать и архивировать." } },
+          { "@type": "Question", "name": "Почему Windows показывает SmartScreen?", "acceptedAnswer": { "@type": "Answer", "text": "Сборка не имеет платной цифровой подписи, поэтому Windows предупреждает о неизвестном издателе. Проверьте SHA-256 и нажмите «Подробнее» → «Выполнить в любом случае»." } },
+          { "@type": "Question", "name": "Как обновить приложение?", "acceptedAnswer": { "@type": "Answer", "text": "Скачайте новый архив и распакуйте его поверх папки с программой. Файл данных в AppData не затрагивается." } },
+          { "@type": "Question", "name": "Как удалить программу?", "acceptedAnswer": { "@type": "Answer", "text": "Закройте приложение и удалите папку с программой. Данные останутся в %LOCALAPPDATA%\\DenyakBudget — их можно удалить отдельно." } }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://denyak.ru/" },
+          { "@type": "ListItem", "position": 2, "name": "Статьи", "item": "https://denyak.ru/statyi.html" },
+          { "@type": "ListItem", "position": 3, "name": "Как установить деняк", "item": "https://denyak.ru/kak-ustanovit-denyak.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="деняк — на главную">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h10a2 2 0 0 1 2 2v1.5"/>
+          <path d="M4.5 7.5V18a2 2 0 0 0 2 2H19a2 2 0 0 0 2-2v-1.5"/>
+          <path d="M21 12.5h-4.25a2.25 2.25 0 0 0 0 4.5H21z"/>
+          <path d="M17.4 14.75h.01"/>
+        </svg>
+      </span>
+      <span>деняк<span class="dot">.</span></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html#features">Возможности</a>
+      <a href="index.html#ai">ИИ</a>
+      <a href="statyi.html">Статьи</a>
+      <a href="index.html#download">Скачать</a>
+    </nav>
+    <a class="btn btn-small" href="index.html#download">Скачать</a>
+  </header>
+
+  <main class="article-page">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><span>/</span><a href="statyi.html">Статьи</a><span>/</span><span>Как установить деняк</span>
+    </nav>
+
+    <article class="article">
+      <span class="eyebrow">установка</span>
+      <h1>Как установить деняк на Windows: пошагово</h1>
+      <p class="article-lead">деняк не требует установщика: это архив с программой, которая запускает локальный сервер и открывает интерфейс в браузере. Ниже — от скачивания до первой операции и доступа с телефона.</p>
+      <div class="article-meta"><span>Обновлено 9 декабря 2026</span><span>5 минут чтения</span></div>
+
+      <nav class="toc" aria-label="Содержание">
+        <b>В статье</b>
+        <ol>
+          <li><a href="#trebovaniya">Что нужно</a></li>
+          <li><a href="#skachat">Скачивание и распаковка</a></li>
+          <li><a href="#smartscreen">SmartScreen</a></li>
+          <li><a href="#zapusk">Первый запуск</a></li>
+          <li><a href="#nastroyka">Первичная настройка</a></li>
+          <li><a href="#telefon">Доступ с телефона</a></li>
+          <li><a href="#backup">Резервная копия</a></li>
+          <li><a href="#obnovlenie">Обновление и удаление</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+        </ol>
+      </nav>
+
+      <div class="article-body">
+        <h2 id="trebovaniya">Что нужно</h2>
+        <ul>
+          <li>Windows 10 или Windows 11, 64-bit.</li>
+          <li>Около 100 МБ свободного места.</li>
+          <li>Права на запуск программ в своей учётной записи.</li>
+          <li>Для доступа с телефона — Wi-Fi сеть и разрешение брандмауэра.</li>
+        </ul>
+        <p>.NET устанавливать не нужно: сборка самодостаточная. Видеокарта нужна только для локальной модели ИИ; без неё можно пользоваться приложением без ИИ или подключить внешний API.</p>
+
+        <h2 id="skachat">Скачивание и распаковка</h2>
+        <ol>
+          <li>Скачайте архив <code>denyak-win-x64.zip</code> (~42 МБ) со <a href="https://github.com/pashkagribok-ai/denyak/releases/latest">страницы релиза</a>.</li>
+          <li>Распакуйте его в отдельную папку, например <code>C:\denyak</code>. Не запускайте EXE прямо из ZIP-архива.</li>
+          <li>В папке будут <code>FamilyBudget.exe</code>, папка <code>wwwroot</code>, README и ярлык запуска.</li>
+        </ol>
+        <p>Если хотите проверить файл, сверьте SHA-256 с указанным на странице релиза:</p>
+        <pre><code>Get-FileHash .\denyak-win-x64.zip -Algorithm SHA256</code></pre>
+
+        <h2 id="smartscreen">SmartScreen: что будет при запуске</h2>
+        <p>Windows может показать синее окно «Windows защитила ваш компьютер» — это нормально для сборки без платной цифровой подписи. Порядок действий:</p>
+        <ol>
+          <li>Нажмите «Подробнее».</li>
+          <li>Нажмите «Выполнить в любом случае».</li>
+        </ol>
+        <p>Если антивирус удалил файл, проверьте хеш и добавьте папку в исключения. Не отключайте защиту целиком.</p>
+
+        <h2 id="zapusk">Первый запуск</h2>
+        <p>Запустите <code>FamilyBudget.exe</code>. Приложение поднимет локальный сервер и откроет браузер с адресом вида <code>http://127.0.0.1:5099</code>. Это не сайт в интернете, а ваше приложение на компьютере.</p>
+        <p>Если браузер не открылся, запустите ярлык ещё раз или вручную откройте адрес из окна приложения. Закрывать чёрное окно консоли нельзя — оно держит сервер.</p>
+
+        <h2 id="nastroyka">Первичная настройка</h2>
+        <ol>
+          <li><strong>Проверьте счета.</strong> Добавьте карту, наличные и другие места хранения денег.</li>
+          <li><strong>Настройте категории.</strong> Оставьте 6–8 основных и добавьте ассоциации: «Ozon», «WB», «Пятёрочка».</li>
+          <li><strong>Добавьте членов семьи.</strong> Так можно разделять общие и личные траты.</li>
+          <li><strong>Выберите валюту и тему.</strong> Настройки применяются к текущему устройству.</li>
+          <li><strong>Внесите первую операцию.</strong> Нажмите «Операция» и попробуйте текстовый ввод или форму.</li>
+        </ol>
+        <p>Если что-то пошло не так, данные можно импортировать из Excel/CSV — старые записи не придётся вводить заново.</p>
+
+        <h2 id="telefon">Доступ с телефона</h2>
+        <p>В настройках есть QR-код и ссылка для телефона. Компьютер и телефон должны быть в одной Wi-Fi сети, компьютер — включён.</p>
+        <ol>
+          <li>Откройте раздел с QR-кодом в настройках.</li>
+          <li>Отсканируйте код телефоном или скопируйте ссылку.</li>
+          <li>Если страница не открывается, разрешите <code>FamilyBudget.exe</code> в брандмауэре Windows.</li>
+        </ol>
+        <p>Ссылка содержит код доступа — не отправляйте её посторонним. Данные при этом остаются на компьютере, в облако они не уходят.</p>
+
+        <h2 id="backup">Резервная копия</h2>
+        <p>Финансовые данные лежат в файле:</p>
+        <pre><code>%LOCALAPPDATA%\DenyakBudget\data.json</code></pre>
+        <p>Рядом лежит папка <code>backups</code> с автоматическими копиями. Скопируйте файл данных на внешний диск или в архив раз в месяц. Перед импортом или массовым удалением делайте отдельную копию. Подробнее — в статье <a href="uchet-rashodov-bez-interneta.html">«Учёт расходов без интернета»</a>.</p>
+
+        <h2 id="obnovlenie">Обновление и удаление</h2>
+        <p><strong>Обновление:</strong> скачайте новый архив и распакуйте поверх папки с программой. Файл данных в <code>AppData</code> не затрагивается.</p>
+        <p><strong>Удаление:</strong> закройте приложение и удалите папку с программой. Данные останутся в <code>%LOCALAPPDATA%\DenyakBudget</code>; если они не нужны, удалите и эту папку.</p>
+
+        <h2 id="faq">Вопросы</h2>
+        <div class="article-faq">
+          <details><summary>Нужно ли устанавливать .NET?</summary><p>Нет. В архив входит самодостаточная сборка: .NET-зависимости не требуются.</p></details>
+          <details><summary>Это установщик или портативная программа?</summary><p>Это архив с EXE и папкой wwwroot. Установщика, служб и автозапуска нет: распакуйте архив и запустите <code>FamilyBudget.exe</code>.</p></details>
+          <details><summary>Где хранятся данные?</summary><p>В файле <code>%LOCALAPPDATA%\DenyakBudget\data.json</code>. Его можно копировать и архивировать.</p></details>
+          <details><summary>Почему Windows показывает SmartScreen?</summary><p>Сборка не имеет платной цифровой подписи, поэтому Windows предупреждает о неизвестном издателе. Проверьте SHA-256 и нажмите «Подробнее» → «Выполнить в любом случае».</p></details>
+          <details><summary>Как обновить приложение?</summary><p>Скачайте новый архив и распакуйте его поверх папки с программой. Файл данных в AppData не затрагивается.</p></details>
+          <details><summary>Как удалить программу?</summary><p>Закройте приложение и удалите папку с программой. Данные останутся в <code>%LOCALAPPDATA%\DenyakBudget</code> — их можно удалить отдельно.</p></details>
+        </div>
+
+        <div class="article-cta">
+          <div>
+            <span class="eyebrow">бесплатно</span>
+            <h2>Скачать деняк для Windows</h2>
+            <p>Windows 10/11 · 64-bit · ~42 МБ · без .NET-зависимостей</p>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/pashkagribok-ai/denyak/releases/latest/download/denyak-win-x64.zip">Скачать для Windows</a>
+        </div>
+
+        <div class="article-related">
+          <h2>Читайте также</h2>
+          <ul>
+            <li><a href="kak-vesti-semeynyy-byudzhet.html">Как вести семейный бюджет: 5 схем</a></li>
+            <li><a href="uchet-rashodov-bez-interneta.html">Учёт расходов без интернета</a></li>
+            <li><a href="programma-dlya-ucheta-deneg-na-windows.html">Программа для учёта денег на Windows: как выбрать</a></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">
+      <span class="brand-mark small">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h10a2 2 0 0 1 2 2v1.5"/>
+          <path d="M4.5 7.5V18a2 2 0 0 0 2 2H19a2 2 0 0 0 2-2v-1.5"/>
+          <path d="M21 12.5h-4.25a2.25 2.25 0 0 0 0 4.5H21z"/>
+        </svg>
+      </span>
+      <span>деняк<span class="dot">.</span></span>
+    </div>
+    <p>© 2026 · бесплатный локальный семейный бюджет</p>
+    <p class="muted"><a href="statyi.html">Статьи</a> · <a href="https://t.me/denyak_app" target="_blank" rel="noopener">Telegram</a> · <a href="https://boosty.to/pashkagribok/donate" target="_blank" rel="noopener">Boosty</a> · <a href="privacy.html">Конфиденциальность</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ИИ для учёта расходов: что он умеет и где ошибается — деняк</title>
+  <meta name="description" content="Как ИИ разбирает траты из текста, чем локальная модель отличается от API, что можно и нельзя доверять и как формулировать запросы.">
+  <link rel="canonical" href="https://denyak.ru/ii-dlya-ucheta-rasshodov.html">
+  <meta name="theme-color" content="#4f46e5">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="деняк">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="ИИ для учёта расходов: что он умеет и где ошибается">
+  <meta property="og:description" content="Разбор трат из текста, локальная модель или API, приватность и проверка результата.">
+  <meta property="og:url" content="https://denyak.ru/ii-dlya-ucheta-rasshodov.html">
+  <meta property="og:image" content="https://denyak.ru/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ИИ для учёта расходов: что он умеет и где ошибается">
+  <meta name="twitter:description" content="Как ИИ разбирает траты из текста и что важно проверять.">
+  <meta name="twitter:image" content="https://denyak.ru/assets/og.jpg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "ИИ для учёта расходов: что он умеет и где ошибается",
+        "description": "Как ИИ разбирает траты из текста, чем локальная модель отличается от API, что можно и нельзя доверять.",
+        "image": "https://denyak.ru/assets/ai.jpeg",
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "inLanguage": "ru",
+        "author": { "@type": "Organization", "name": "деняк" },
+        "publisher": { "@type": "Organization", "name": "деняк", "logo": { "@type": "ImageObject", "url": "https://denyak.ru/favicon.svg" } },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://denyak.ru/ii-dlya-ucheta-rasshodov.html" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://denyak.ru/" },
+          { "@type": "ListItem", "position": 2, "name": "Статьи", "item": "https://denyak.ru/statyi.html" },
+          { "@type": "ListItem", "position": 3, "name": "ИИ для учёта расходов", "item": "https://denyak.ru/ii-dlya-ucheta-rasshodov.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="деняк — на главную">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h10a2 2 0 0 1 2 2v1.5"/>
+          <path d="M4.5 7.5V18a2 2 0 0 0 2 2H19a2 2 0 0 0 2-2v-1.5"/>
+          <path d="M21 12.5h-4.25a2.25 2.25 0 0 0 0 4.5H21z"/>
+          <path d="M17.4 14.75h.01"/>
+        </svg>
+      </span>
+      <span>деняк<span class="dot">.</span></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html#features">Возможности</a>
+      <a href="index.html#ai">ИИ</a>
+      <a href="statyi.html">Статьи</a>
+      <a href="index.html#download">Скачать</a>
+    </nav>
+    <a class="btn btn-small" href="index.html#download">Скачать</a>
+  </header>
+
+  <main class="article-page">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><span>/</span><a href="statyi.html">Статьи</a><span>/</span><span>ИИ для учёта расходов</span>
+    </nav>
+
+    <article class="article">
+      <span class="eyebrow">ии и деньги</span>
+      <h1>ИИ для учёта расходов: что он умеет и где ошибается</h1>
+      <p class="article-lead">ИИ удобен не тем, что «думает за вас», а тем, что превращает обычную фразу в готовую операцию. Разбираем, какие задачи он решает хорошо, где ошибается и как выбрать между локальной моделью и внешним API.</p>
+      <div class="article-meta"><span>Обновлено 9 декабря 2026</span><span>7 минут чтения</span></div>
+
+      <nav class="toc" aria-label="Содержание">
+        <b>В статье</b>
+        <ol>
+          <li><a href="#chto-umeet">Что ИИ делает хорошо</a></li>
+          <li><a href="#primery">Примеры запросов</a></li>
+          <li><a href="#ogranicheniya">Где он ошибается</a></li>
+          <li><a href="#lokalno-api">Локальная модель или API</a></li>
+          <li><a href="#zhelezo">Что нужно для локальной модели</a></li>
+          <li><a href="#privatnost">Приватность</a></li>
+          <li><a href="#proverka">Как проверять результат</a></li>
+        </ol>
+      </nav>
+
+      <div class="article-body">
+        <h2 id="chto-umeet">Что ИИ делает хорошо</h2>
+        <p>Самая полезная задача для бюджета — <strong>разбор текста на структурированные операции</strong>. Вы пишете так, как думаете, а на выходе получаете дату, сумму, тип, категорию, счёт и комментарий.</p>
+        <p>Хорошо получается:</p>
+        <ul>
+          <li>несколько операций в одной фразе;</li>
+          <li>относительные даты — «вчера», «3 декабря», «в пятницу»;</li>
+          <li>переводы между счетами;</li>
+          <li>разные формулировки одной категории — «пятёрочка», «продукты», «магазин»;</li>
+          <li>быстрое исправление: ИИ разобрал, вы проверили и поправили одну карточку.</li>
+        </ul>
+
+        <figure class="article-shot">
+          <div class="browser">
+            <div class="browser-top"><span>деняк — разбор текста</span><span class="win-controls" aria-hidden="true"><i class="min"></i><i class="max"></i><i class="close"></i></span></div>
+            <div class="browser-screen"><img src="assets/ai.jpeg" alt="Результат разбора трат с помощью ИИ в деняке" loading="lazy" decoding="async"></div>
+          </div>
+          <figcaption>Результат всегда показывается карточками: можно проверить и поправить до сохранения.</figcaption>
+        </figure>
+
+        <h2 id="primery">Примеры запросов</h2>
+        <p>Чем конкретнее формулировка, тем меньше правок:</p>
+        <ul>
+          <li><code>вчера продукты 2450 и такси 380</code></li>
+          <li><code>3 декабря кафе 1200, аптека 640</code></li>
+          <li><code>перевёл 5000 с карты на наличные</code></li>
+          <li><code>зарплата 120000 на основную карту</code></li>
+          <li><code>озон 1500 кроссовки, доставка 300</code></li>
+        </ul>
+        <p>Если ИИ не уверен в категории, он всё равно покажет карточку — вы выберете категорию вручную. Это нормальный сценарий: автоматизация ускоряет ввод, но последнее слово остаётся за человеком.</p>
+
+        <h2 id="ogranicheniya">Где ИИ ошибается и что нельзя ему доверять</h2>
+        <ul>
+          <li><strong>Он не знает ваш баланс.</strong> Модель разбирает текст, а не проверяет, хватает ли денег на счёте.</li>
+          <li><strong>Он не заменяет банк.</strong> Операции не подтягиваются автоматически, если вы не внесли их текстом или импортом.</li>
+          <li><strong>Категории могут не совпасть.</strong> «Доставка» может стать «Кафе», а «такси» — «Транспортом» или «Другое». Проверяйте спорные места.</li>
+          <li><strong>Он не даёт финансовых советов.</strong> Вопросы «стоит ли брать кредит» и «куда инвестировать» — не к парсеру трат.</li>
+          <li><strong>Чувствительные данные.</strong> Не отправляйте номера карт, CVV, пароли и полные паспортные данные — они не нужны для учёта.</li>
+        </ul>
+        <p>Правило простое: ИИ ускоряет ввод, но не отменяет проверку. В приложении результат разбора всегда показывается до сохранения.</p>
+
+        <h2 id="lokalno-api">Локальная модель или API</h2>
+        <p>Есть два способа подключить ИИ:</p>
+        <table>
+          <thead><tr><th></th><th>Локальная Ollama</th><th>Свой API</th></tr></thead>
+          <tbody>
+            <tr><td>Где работает</td><td>На вашем компьютере</td><td>На сервере провайдера</td></tr>
+            <tr><td>Текст операции</td><td>Не покидает компьютер</td><td>Уходит провайдеру</td></tr>
+            <tr><td>Интернет</td><td>Не нужен</td><td>Нужен</td></tr>
+            <tr><td>Стоимость</td><td>Бесплатно, но нужен мощный ПК</td><td>Оплата за запросы</td></tr>
+            <tr><td>Скорость</td><td>Зависит от железа</td><td>Зависит от провайдера</td></tr>
+            <tr><td>Качество</td><td>Достаточно для разбора фраз</td><td>Обычно выше</td></tr>
+          </tbody>
+        </table>
+        <p>Если важна приватность — локальная модель. Если компьютер слабый или нужна максимальная точность — внешний API. В деняке можно переключаться между вариантами в настройках.</p>
+
+        <h2 id="zhelezo">Что нужно для локальной модели</h2>
+        <p>Для разбора коротких фраз не нужна огромная модель. Небольшие instruct-модели на 3–7 млрд параметров справляются с задачей, если дать им понятную инструкцию.</p>
+        <ul>
+          <li><strong>3B</strong> — комфортно на большинстве современных компьютеров, хватает для простых фраз.</li>
+          <li><strong>7B</strong> — точнее, но требует больше памяти; лучше работает при 8–12 ГБ ОЗУ/видеопамяти.</li>
+          <li><strong>Без видеокарты</strong> — можно, но медленнее; для регулярного использования практичнее API.</li>
+        </ul>
+        <p>Модель устанавливается отдельно через Ollama. Приложение только отправляет запрос на локальный адрес — по умолчанию <code>http://127.0.0.1:11434</code>.</p>
+
+        <h2 id="privatnost">Приватность</h2>
+        <p>При локальной модели текст операции остаётся на компьютере. При внешнем API он уходит выбранному провайдеру — это стоит учитывать, если в комментариях есть имена, адреса или другие личные данные.</p>
+        <p>Ключ API хранится зашифрованным через DPAPI и привязан к учётной записи Windows. В открытом виде он не лежит. Подробнее о локальных данных — в статье <a href="uchet-rashodov-bez-interneta.html">«Учёт расходов без интернета»</a>.</p>
+
+        <h2 id="proverka">Как проверять результат</h2>
+        <ol>
+          <li>Сверьте суммы: они должны совпадать с чеком или списанием.</li>
+          <li>Проверьте дату — особенно «вчера» и относительные дни.</li>
+          <li>Посмотрите категорию и счёт: ошибки здесь чаще всего.</li>
+          <li>Если операция лишняя — удалите карточку до сохранения.</li>
+          <li>Если одной не хватает — добавьте вручную и сохраните вместе с остальными.</li>
+        </ol>
+        <p>Такой цикл занимает меньше времени, чем ручная форма, но сохраняет контроль над данными.</p>
+
+        <div class="article-cta">
+          <div>
+            <span class="eyebrow">бесплатно</span>
+            <h2>Попробуйте ввод трат текстом</h2>
+            <p>Локальная Ollama или свой API · Windows 10/11 · данные на компьютере</p>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/pashkagribok-ai/denyak/releases/latest/download/denyak-win-x64.zip">Скачать для Windows</a>
+        </div>
+
+        <div class="article-related">
+          <h2>Читайте также</h2>
+          <ul>
+            <li><a href="programma-dlya-ucheta-deneg-na-windows.html">Программа для учёта денег на Windows: как выбрать</a></li>
+            <li><a href="uchet-rashodov-bez-interneta.html">Учёт расходов без интернета: локальные данные</a></li>
+            <li><a href="kak-vesti-semeynyy-byudzhet.html">Как вести семейный бюджет: 5 схем</a></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">
+      <span class="brand-mark small">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h10a2 2 0 0 1 2 2v1.5"/>
+          <path d="M4.5 7.5V18a2 2 0 0 0 2 2H19a2 2 0 0 0 2-2v-1.5"/>
+          <path d="M21 12.5h-4.25a2.25 2.25 0 0 0 0 4.5H21z"/>
+        </svg>
+      </span>
+      <span>деняк<span class="dot">.</span></span>
+    </div>
+    <p>© 2026 · бесплатный локальный семейный бюджет</p>
+    <p class="muted"><a href="statyi.html">Статьи</a> · <a href="https://t.me/denyak_app" target="_blank" rel="noopener">Telegram</a> · <a href="https://boosty.to/pashkagribok/donate" target="_blank" rel="noopener">Boosty</a> · <a href="privacy.html">Конфиденциальность</a></p>
+  </footer>
+</body>
+</html>
