@@ -1,6 +1,6 @@
-import { icon, CATEGORY_ICONS, ICONS } from './icons.js?v=0.1.6';
-import { donutSVG, barsSVG, fmtCompact } from './charts.js?v=0.1.6';
-import { api } from './api.js?v=0.1.6';
+import { icon, CATEGORY_ICONS, ICONS } from './icons.js?v=0.1.7';
+import { donutSVG, barsSVG, fmtCompact } from './charts.js?v=0.1.7';
+import { api } from './api.js?v=0.1.7';
 
 /* ------------------------------------------------------------------ */
 /*  Helpers                                                            */
@@ -675,7 +675,7 @@ async function checkForUpdates() {
     if (!response.ok) return;
     const data = await response.json();
     if (!data || !data.version) return;
-    if (isNewerVersion(data.version, state.version || '0.1.6')) showUpdateLink(data);
+    if (isNewerVersion(data.version, state.version || '0.1.7')) showUpdateLink(data);
     else hideUpdateLink();
   } catch (error) {
     // Офлайн или недоступный сервер — просто считаем, что обновлений нет.
@@ -719,7 +719,7 @@ function feedbackUrl() {
   const url = new URL(`https://forms.yandex.ru/u/${FEEDBACK_FORM_ID}/`);
   url.searchParams.set('iframe', '1');
   url.searchParams.set('theme', document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
-  url.searchParams.set('app_version', state.version || '0.1.6');
+  url.searchParams.set('app_version', state.version || '0.1.7');
   url.searchParams.set('os', 'Windows');
   url.searchParams.set('source', 'app');
   return url.toString();
@@ -742,14 +742,14 @@ function openFeedback() {
 
 function renderFeedback() {
   const src = feedbackUrl();
-  $('#view').innerHTML = pageHead('Обратная связь', 'Помогите сделать Деняк лучше') + `
-    <div class="feedback-page">
-      <p class="feedback-lead">Форма откроется на Яндексе. Не отправляйте номера карт, пароли и другие чувствительные данные.</p>
-      <div class="feedback-frame feedback-frame-page">
-        <iframe src="${esc(src)}" name="ya-form-${FEEDBACK_FORM_ID}" height="1700" title="Обратная связь" allow="clipboard-write"></iframe>
-      </div>
-      <p class="feedback-note">Если форма не загрузилась, <a href="${esc(src)}" target="_blank" rel="noopener">откройте её в браузере</a>. Сообщение и контакт обрабатываются Яндекс Формами.</p>
-    </div>`;
+  $('#view').innerHTML = `<div class="feedback-page">
+    ${pageHead('Обратная связь', 'Помогите сделать Деняк лучше')}
+    <p class="feedback-lead">Форма откроется на Яндексе. Не отправляйте номера карт, пароли и другие чувствительные данные.</p>
+    <div class="feedback-frame feedback-frame-page">
+      <iframe src="${esc(src)}" name="ya-form-${FEEDBACK_FORM_ID}" height="1700" title="Обратная связь" allow="clipboard-write"></iframe>
+    </div>
+    <p class="feedback-note">Если форма не загрузилась, <a href="${esc(src)}" target="_blank" rel="noopener">откройте её в браузере</a>. Сообщение и контакт обрабатываются Яндекс Формами.</p>
+  </div>`;
   loadYandexFormsEmbed();
 }
 
@@ -2486,7 +2486,7 @@ async function renderSettings() {
 
       <section class="card settings-card wide about-card">
         <div class="about-mark">${icon('wallet')}</div>
-        <div><b>Деняк ${esc(state.version || '0.1.6')}</b><p>Локальный семейный бюджет. Работает без интернета, данные не покидают компьютер.</p><p class="about-links"><a href="https://t.me/denyak_app" target="_blank" rel="noopener">Telegram</a> · <a href="https://boosty.to/pashkagribok/donate" target="_blank" rel="noopener">Boosty</a> · <a href="https://denyak.ru/privacy" target="_blank" rel="noopener">Конфиденциальность</a></p></div>
+        <div><b>Деняк ${esc(state.version || '0.1.7')}</b><p>Локальный семейный бюджет. Работает без интернета, данные не покидают компьютер.</p><p class="about-links"><a href="https://t.me/denyak_app" target="_blank" rel="noopener">Telegram</a> · <a href="https://boosty.to/pashkagribok/donate" target="_blank" rel="noopener">Boosty</a> · <a href="https://denyak.ru/privacy" target="_blank" rel="noopener">Конфиденциальность</a></p></div>
       </section>
     </div>`;
 

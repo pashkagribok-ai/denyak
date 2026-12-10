@@ -1823,7 +1823,7 @@ button.support-link {
   .feedback-frame { height: calc(100dvh - 190px); min-height: 380px; }
 }
 
-.feedback-page { max-width: 860px; margin: 0 auto; }
+.feedback-page { max-width: 600px; margin: 0 auto; }
 .feedback-lead { margin: 0 0 12px; font-size: 12px; line-height: 1.5; color: var(--muted); }
 .feedback-frame-page { height: auto; min-height: 0; overflow: visible; }
 .feedback-frame-page iframe { height: 1700px; }

@@ -330,7 +330,7 @@
   },
   "transactionCount": 22,
   "dataPath": "%LOCALAPPDATA%\\DenyakBudget\\data.json",
-  "version": "0.1.6"
+  "version": "0.1.7"
 };
 const DEMO_TX = [
   {
@@ -621,4 +621,5 @@ const DEMO_TX = [
   }
 ];
 const DEMO_DEVICE = { device: 'demo', settings: DEMO_STATE.settings };
+
 
