@@ -6,7 +6,7 @@
 
 **Скачать:** https://denyak.ru/
 
-[Telegram](https://t.me/denyak_app) · [Boosty](https://boosty.to/pashkagribok/donate) · [Политика конфиденциальности](https://denyak.ru/privacy.html) · [История версий](CHANGELOG.md)
+[Telegram](https://t.me/denyak_app) · [Boosty](https://boosty.to/pashkagribok/donate) · [Политика конфиденциальности](https://denyak.ru/privacy) · [История версий](CHANGELOG.md)
 
 ![Деняк — семейный бюджет, который понимает текст](assets/og.jpg)
 
