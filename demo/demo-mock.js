@@ -127,10 +127,10 @@
       if (items.length >= 3) break;
     }
 
-    if (!items.length) return { items: [], reply: 'Не нашёл сумму. В демо попробуйте: «продукты 2450, такси 380».', usedAi: false };
+    if (!items.length) return { items: [], reply: 'Демо: не нашёл сумму. В демо попробуйте: «продукты 2450, такси 380».', usedAi: false };
     return {
       items,
-      reply: `Добавлю ${items.length} ${items.length === 1 ? 'операцию' : items.length < 5 ? 'операции' : 'операций'}.`,
+      reply: `Демо-разбор: добавлю ${items.length} ${items.length === 1 ? 'операцию' : items.length < 5 ? 'операции' : 'операций'}.`,
       usedAi: true
     };
   }
