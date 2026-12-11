@@ -16,7 +16,22 @@
   line-height: 1.2;
 }
 .demo-badge b { color: var(--text); font-weight: 650; }
-.demo-badge span { color: var(--muted); }
+.demo-badge > span { color: var(--muted); }
+.demo-badge .demo-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.demo-badge .demo-home:hover { background: color-mix(in srgb, var(--accent) 86%, #000); }
+.demo-badge .demo-home .ic { width: 14px; height: 14px; color: currentColor; }
 .demo-badge button {
   border: 0;
   border-radius: 999px;
@@ -40,5 +55,8 @@
     padding: 8px 10px;
     font-size: 11px;
   }
-  .demo-badge span { display: none; }
+  .demo-badge > span { display: none; }
+  .demo-badge button,
+  .demo-badge .demo-home { padding: 9px 12px; }
+  .main { padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
 }

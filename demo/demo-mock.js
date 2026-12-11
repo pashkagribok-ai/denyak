@@ -209,7 +209,12 @@
   document.addEventListener('DOMContentLoaded', () => {
     const badge = document.createElement('div');
     badge.className = 'demo-badge';
-    badge.innerHTML = '<b>Демо</b><span>данные не сохраняются</span><button type="button">Сбросить</button>';
+    badge.innerHTML = '<b>Демо</b><span>данные не сохраняются</span>' +
+      '<a class="demo-home" href="https://denyak.ru/" aria-label="На главную страницу Деняк">' +
+      '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>' +
+      '<span>На главную</span></a>' +
+      '<button type="button">Сбросить</button>';
     badge.querySelector('button').addEventListener('click', () => location.reload());
     document.body.appendChild(badge);
   });
