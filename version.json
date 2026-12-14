@@ -1,5 +1,5 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "url": "https://denyak.ru/?utm_source=app&utm_medium=update#download",
-  "notes": "Исправлена безопасность: защита от DNS rebinding, проверка Host/Origin и привязка API-ключа к адресу."
+  "notes": "Деняк работает в трее: без окна консоли. Добавлен автозапуск при входе в Windows."
 }
